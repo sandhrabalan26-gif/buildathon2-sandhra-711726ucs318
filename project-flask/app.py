@@ -21,21 +21,22 @@ app = Flask(__name__)
 # A simple list instead of a database. It's emptied when the server restarts, which is fine for today.
 # TODO: rename it and store what your app needs (dicts are handy: {"name": ..., "rating": ...})
 items = []
-
+MAX_SEATS=25
 
 # ---------- Pages ----------
 @app.route("/")
 def home():
     # TODO: pass whatever your page needs to show
-    return render_template("index.html", items=items)
+    return render_template("index.html", items=items, max_seats=MAX_SEATS)
 
 
 @app.route("/add", methods=["POST"])
 def add():
     # The form's <input name="item"> arrives here
-    item = request.form.get("item", "").strip()
-    if item:
-        items.append(item)
+    name= request.form.get("name", "").strip()
+    dept= request.form.get("dept", "").strip()
+    if name and dept and len(items)<MAX_SEATS:
+        items.append({"name": name, "dept":dept})
     return redirect(url_for("home"))   # go back to the home page
 
 

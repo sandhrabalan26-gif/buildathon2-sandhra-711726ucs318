@@ -1,13 +1,13 @@
 # 🚀 Project Name
-
+College Event Registration System
 > **One sentence:** what does it do, and who is it for?
-
-**Tool:** Flask · **Made by:** Your Name (Register No.) · **Event:** Buildathon 2
+It allows students to register for college events easily. It displays the list of registered students and prevents registration when the maximum seat limit is reached.
+**Tool:** Flask · **Made by:** Sandhra (Register No:711726ucs318) · **Event:** Buildathon 2
 
 ## ✨ Features
-- Feature 1
-- Feature 2
-- Feature 3
+1. Student Registration Form
+2. Live Student List
+3. Seat Limit Management
 
 ## ▶️ How to run
 ```powershell
@@ -19,10 +19,15 @@ python app.py
 ```
 
 ## 📸 Screenshot
-![screenshot](screenshot.png)
+![alt text](image.png)
 
 ## 🧠 What I learned
-- ...
+Learned how to develop a web application using Python Flask and how to create HTML forms for student registration.
+Learned how to connect frontend HTML pages with backend Python code and improved my problem-solving and debugging skills.
 
 ## 🔮 What I'd add next
-- ...
+Add an admin dashboard to manage registrations.
+
+Add a search option to find registered students.
+
+Improve the user interface and design.
