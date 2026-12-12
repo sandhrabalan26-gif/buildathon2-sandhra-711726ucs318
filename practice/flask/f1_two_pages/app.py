@@ -9,12 +9,25 @@ Task: pages / and /about, each with a link to the other.
 3. "Your turn": make the change from the guide, so this file shows YOUR work.
 4. Push your practice (see the end of 03-PRACTICE.md).
 """
+
 from flask import Flask
 
 app = Flask(__name__)
 
 
-# Type the two routes (home and about) from the guide here.
+@app.route("/")
+def home():
+    return "<h1>Home</h1><p>Welcome!</p><a href='/about'>About me</a><br><a href='/hobbies'>My Hobbies</a>"
+
+
+@app.route("/about")
+def about():
+    return "<h1>About</h1><p>I am learning Flask.</p><a href='/'>Home</a>"
+
+
+@app.route("/hobbies")
+def hobbies():
+    return "<h1>My Hobbies</h1><p>I enjoy reading books and learning programming.</p><a href='/'>Home</a>"
 
 
 if __name__ == "__main__":
